@@ -79,7 +79,7 @@ I looked at several areas to understand how the two rider groups use the system.
 
 Annual members accounted for approximately 64.4% of rides, while casual riders accounted for 35.6%.
 
-Although members make up the larger share of rides, casual riders still represent a significant part of Cyclistic's customer base.
+Although members make up the larger share of rides, casual riders still represent a significant part of Cyclistic's customers total usage.
 
 ![Member vs Casual Ride Share](images/membership_share.png)
 
@@ -104,7 +104,7 @@ Looking at average ride duration across the week helps show whether the differen
 
 Hourly activity provides another way to compare the two groups.
 
-Member activity shows stronger patterns around typical commuting hours, while casual usage has a different daily pattern.
+Member activity shows stronger patterns around typical commuting hours, while casual usage has a different daily pattern more concentrated in the afternoon and early evening.
 
 ![Hourly Ride Activity](images/hourly_ride_activity.png)
 
@@ -176,7 +176,7 @@ For example:
 - Clinton St & Madison St had 73.2% weekday casual activity, compared with 87.7% for members.
 - Wells St & Elm St had 61.2% weekday casual activity, compared with 72.6% for members.
 
-These results show that some casual riders are using the system in patterns that are closer to member behavior than the overall casual rider averages might suggest.
+These results show that at some stations some casual riders are using the system in patterns that are closer to member behavior than the overall casual rider averages might suggest.
 
 These stations could be worth exploring for targeted membership marketing. However, the data does not identify individual riders or tell us whether these riders would actually purchase an annual membership.
 
