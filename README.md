@@ -50,6 +50,8 @@ The data is anonymized and does not identify individual customers. This means th
 
 The original trip data is not included in this repository. Only the analysis, documentation, and visualizations are shared.
 
+To reproduce the analysis, download the corresponding monthly CSV files from the Divvy Historical Trip Data source and update the file paths in the notebook to match your local data folder.
+
 ## 3. Process – Data Cleaning
 
 The 12 monthly CSV files were imported into Python using pandas and combined into one dataset for analysis.
@@ -79,7 +81,7 @@ I looked at several areas to understand how the two rider groups use the system.
 
 Annual members accounted for approximately 64.4% of rides, while casual riders accounted for 35.6%.
 
-Although members make up the larger share of rides, casual riders still represent a significant part of Cyclistic's customers total usage.
+Although members make up the larger share of rides, casual riders still represent a significant part of Cyclistic's customers total ride activity.
 
 ![Member vs Casual Ride Share](images/membership_share.png)
 
@@ -176,7 +178,7 @@ For example:
 - Clinton St & Madison St had 73.2% weekday casual activity, compared with 87.7% for members.
 - Wells St & Elm St had 61.2% weekday casual activity, compared with 72.6% for members.
 
-These results show that at some stations some casual riders are using the system in patterns that are closer to member behavior than the overall casual rider averages might suggest.
+These results suggest that casual riding activity at some stations follows weekday patterns that are closer to member activity than the overall casual rider averages might suggest.
 
 These stations could be worth exploring for targeted membership marketing. However, the data does not identify individual riders or tell us whether these riders would actually purchase an annual membership.
 
