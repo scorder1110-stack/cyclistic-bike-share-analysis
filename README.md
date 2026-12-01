@@ -6,11 +6,11 @@
 
 For this project, I analyzed 12 months of Cyclistic bike-share data to understand how annual members and casual riders use the bike-share system differently.
 
-The goal of the project was to identify differences in riding behavior and use those findings to recommend ways Cyclistic could encourage more casual riders to become annual members.
+Cyclistic's marketing team believed that converting casual riders into annual members was important to the company's long-term growth and sustainability. Understanding differences in riding behavior could help identify opportunities to encourage more casual riders to become annual members.
 
-I used Python to clean, organize, and analyze approximately 6 million ride records. I then created visualizations to look at ride duration, time of day, day of week, monthly activity, and station usage.
+I used Python to clean, organize, and analyze approximately 6 million ride records. I then created visualizations to examine ride duration, time of day, day of week, monthly activity, and station usage.
 
-One area I wanted to explore further was whether some casual riders were already using the system in ways that looked similar to annual members.
+One area I wanted to explore further was whether some casual riders were already using the system in ways that resembled annual members, potentially revealing opportunities for targeted membership marketing.
 
 ## 1. Ask – Business Task
 
